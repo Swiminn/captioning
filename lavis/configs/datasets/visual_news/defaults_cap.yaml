@@ -1,0 +1,15 @@
+# Visual News caption dataset default config.
+# For evaluation-only usage you may also embed an inline build_info block
+# directly inside a project YAML. This file enables standard builder
+# resolution via default_config_path.
+
+datasets:
+  visual_news_caption:
+    dataset_card: dataset_card/visual_news_caption.md
+    data_type: images
+    build_info:
+      annotations:
+        test:
+          storage: /home/user/suyoung/cap-pe-de/datasets/origin/data.json
+      images:
+        storage: /home/user/suyoung/cap-pe-de/datasets/origin
